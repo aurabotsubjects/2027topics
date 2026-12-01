@@ -22,7 +22,7 @@
   h1{ font-family:var(--f-display); font-weight:900; font-size:clamp(40px,6vw,76px); line-height:1.02; margin:10px 0 12px; letter-spacing:-.01em; }
   .sub{ max-width:760px; margin:0 auto; font-size:clamp(17px,1.6vw,21px); line-height:1.5; color:rgba(251,243,224,.82); }
   main{ flex:1; width:100%; max-width:1280px; margin:0 auto; padding:34px 24px 64px; }
-  .grid{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:28px; }
+  .grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:28px; max-width:1200px; margin-left:auto; margin-right:auto; }
   .card{
     --c:#0B7A55; --ch:#3FBF86;
     position:relative; display:flex; flex-direction:column; text-decoration:none; color:inherit; overflow:hidden;
@@ -58,7 +58,7 @@
 <header>
   <div class="kicker">Years 5–6 · Teacher presentation apps</div>
   <h1>2027 Topics</h1>
-  <p class="sub">Three ten-week topics, in the order we'll teach them. Choose one to open its lessons, slides and teacher notes.</p>
+  <p class="sub">Four ten-week topics, in the order we'll teach them. Choose one to open its lessons, slides and teacher notes.</p>
 </header>
 
 <main>
@@ -93,6 +93,17 @@
         <h2>The Royal Road</h2>
         <p>Follow the Royal Road across an ancient empire and collect the fragments of the Seal of the Kings. Ten weeks, fifty lessons.</p>
         <div class="days">History · Geography · Science: animal communities · Technology: qanats &amp; Royal Road codes · Art</div>
+        <span class="go">Open topic →</span>
+      </div>
+    </a>
+
+    <a class="card" href="china/index.html" style="--c:#B3342B; --ch:#E8847A">
+      <div class="pic"><img src="china/assets/img/hero-w01.webp" alt="" onerror="this.remove()"><span class="order">Topic 4 · Fourth</span></div>
+      <div class="body">
+        <div class="topic">Ancient China &amp; the Silk Road</div>
+        <h2>The Unbroken Thread</h2>
+        <p>A lacquer box, a silk thread with ten knots and a faded map: follow the thread from the Shang to the Silk Road. Ten weeks, fifty lessons.</p>
+        <div class="days">History · Rivers, trade &amp; rules · Science: forces &amp; magnets · Technology: inventors &amp; the design cycle · Art: ink &amp; brush</div>
         <span class="go">Open topic →</span>
       </div>
     </a>

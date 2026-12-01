@@ -1,0 +1,44 @@
+/* ==========================================================
+   THE UNBROKEN THREAD — "Ink, Paper and Thread"
+   Loaded last: re-maps the engine's colour names to the China palette.
+   --paper #F4ECDD · --ink #1C1B19 · --cinnabar #B3342B · --jade #3E7A68
+   --indigo #27476B · --ochre #C99A3E · --mist #DCD6C8
+   ========================================================== */
+:root{
+  --paper:#F4ECDD; --cinnabar:#B3342B; --indigo:#27476B; --ochre:#C99A3E; --mist:#DCD6C8; --jadeink:#3E7A68;
+  --parchment:#F4ECDD; --ink:#1C1B19; --lapis:#27476B; --lapis-deep:#14263a; --turq:#3E7A68; --emerald:#3E7A68;
+  --terracotta:#B3342B; --saffron:#C99A3E; --gold-leaf:#C99A3E; --sand:#F4ECDD; --crimson:#B3342B; --night:#10161d; --clay:#a78f6a; --stone:#DCD6C8;
+  --obsidian:#10161d; --basalt:#1b2630; --basalt-2:#26343f;
+  --amate:#F4ECDD; --amate-hi:#FBF6EA; --amate-deep:#DCD0B4;
+  --cacao:#5a4a36; --cacao-ink:#1C1B19;
+  --jade:#3E7A68; --jade-hi:#7FC8B8; --quetzal:#2b5a4b;
+  --maya-blue:#27476B; --maya-blue-hi:#8FB0D6;
+  --cochineal:#B3342B; --cochineal-hi:#E0766D;
+  --gold:#C99A3E; --gold-hi:#E8C77A; --copper:#9a4a2c; --copper-hi:#d98c6a; --spark:#F4E2B4; --turquoise:#3E7A68;
+  --wheat:#E8C77A; --trig-red:#B3342B; --survey-paper:#F4ECDD;
+  --history:#B3342B; --geography:#27476B; --science:#3E7A68; --technology:#C99A3E; --art:#1C1B19;
+  --f-royal:"Fraunces", Georgia, serif;
+  --f-display:"Fraunces", "Iowan Old Style", Georgia, serif;
+}
+body{ background:#10161d; }
+.brand b{ font-family:"Fraunces", Georgia, serif; letter-spacing:.01em; }
+.china-map{ width:100%; height:auto; display:block; border-radius:14px; }
+.fret-strip{ opacity:.7; }
+.ix-note{ font-size:24px; opacity:.85; }
+.abacus-wrap{ display:grid; grid-template-columns:1fr 520px; gap:44px; align-items:start; }
+.abacus-frame{ background:linear-gradient(#6b3f2a,#4a2a1a); border-radius:20px; padding:26px 30px 30px; box-shadow:var(--sh-3); position:relative; }
+.abacus-rods{ display:flex; gap:18px; justify-content:center; }
+.abacus-rod{ position:relative; width:130px; height:440px; display:flex; flex-direction:column; align-items:center; }
+.abacus-rod::before{ content:""; position:absolute; left:50%; top:0; bottom:0; width:6px; margin-left:-3px; background:#d9c9a0; border-radius:3px; }
+.abacus-bar{ position:absolute; left:-12px; right:-12px; top:128px; height:14px; background:#3a2012; border-radius:4px; z-index:2; }
+.bead{ position:absolute; width:104px; height:46px; margin-left:-52px; left:50%; border-radius:50%/60%; background:radial-gradient(circle at 35% 30%,#e8c77a,#b8863a 70%,#8a5f1e); box-shadow:0 3px 4px rgba(0,0,0,.45); cursor:pointer; transition:top .28s var(--ease-paper); z-index:3; border:0; padding:0; }
+.bead.on{ background:radial-gradient(circle at 35% 30%,#f0937f,#B3342B 70%,#7a1f19); }
+.abacus-digit{ font-family:var(--f-label); font-weight:900; font-size:54px; text-align:center; color:#F4ECDD; margin-top:14px; }
+.abacus-total{ font-family:var(--f-label); font-weight:900; font-size:96px; line-height:1; }
+.thread-glow{ animation:tglow 2.4s ease-in-out infinite alternate; }
+@keyframes tglow{ from{ filter:drop-shadow(0 0 4px rgba(232,199,122,.3)); } to{ filter:drop-shadow(0 0 22px rgba(232,199,122,.9)); } }
+
+/* ---- readability fixes (Dec 2026) ---- */
+/* side-note label sits on a pale panel in discussion slides: use a deep teal, not the dark-slide turquoise */
+.d8 .sidenote .sn-lab, .slide:not(.paperbg) .content .d8 .sidenote .sn-lab{ color:#0B5A52 !important; }
+.d8 .sidenote .sn-src{ opacity:.85; }
